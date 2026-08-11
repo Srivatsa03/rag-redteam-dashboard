@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/bar.tsx","./src/components/compare.tsx","./src/components/rundetail.tsx","./src/components/runlist.tsx","./src/lib/api.ts","./src/lib/useasync.ts"],"version":"5.9.3"}
